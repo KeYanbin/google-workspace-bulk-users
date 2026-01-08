@@ -1,0 +1,28 @@
+{
+  "name": "google-workspace-bulk-users",
+  "version": "1.0.0",
+  "description": "使用 Google Admin SDK Directory API 批量添加 Google Workspace 用户",
+  "main": "src/index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js",
+    "start:existing": "node src/index.js --no-generate",
+    "dry-run": "node src/index.js --dry-run",
+    "generate-only": "node src/generateUsers.js",
+    "delete": "node src/delete.js",
+    "delete:dry-run": "node src/delete.js --dry-run"
+  },
+  "keywords": [
+    "google-workspace",
+    "admin-sdk",
+    "bulk-users"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "csv-parse": "^5.5.3",
+    "dotenv": "^16.3.1",
+    "googleapis": "^130.0.0",
+    "ora": "^8.0.1"
+  }
+}
